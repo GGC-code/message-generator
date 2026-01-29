@@ -1,8 +1,8 @@
-#Random Phrase Generator#
+# Random Phrase Generator
 
 A tiny JavaScript project that generates a random phrase every time you run it. Perfect as a beginner-friendly example for practicing arrays, functions, and randomness in JavaScript.
 
-##What it does?##
+## What it does?
 
 -a starting phrase
 
@@ -12,7 +12,7 @@ A tiny JavaScript project that generates a random phrase every time you run it. 
 
 Then combines them into one sentence and prints it to the console.
 
-##How to run##
+## How to run
 
 1. Make sure **Node.js** is installed on your machine
 
@@ -22,3 +22,4 @@ Then combines them into one sentence and prints it to the console.
 3. Run the script from the terminal:
    `node randomPhrase.js`
    
+
